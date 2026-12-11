@@ -1,15 +1,42 @@
-<!DOCTYPE html> 
-<head>  </head>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PHP Syntax</title>
+</head>
 <body> 
+
     <h1>PHP Syntax</h1>
     <h2>Basic PHP Syntax</h2>
+
     <p>A PHP script can be placed anywhere in the document.</p>
-    <p>A PHP script starts with <?php and ends with ?>:</p>
+    <p>A PHP script starts with &lt;?php and ends with ?&gt;:</p>
+
     <img src="https://www.w3schools.com/html/img_girl.jpg"
-     alt="Djevojka" title="Djevojka">
-    <img src="slike/php-logo.png" alt="PHP logo" title="PHP logo">
-<footer>
-    <p>&copy;Karla Petek</p>
-    <a href="https://github.com/KarlaPetek/ZadaciPhp"> &amp; <p>ZadaciPhp. All rights reserved.</p>
-</footer>    
+         alt="Djevojka" title="Djevojka">
+
+    <img src="slike/php-logo.png"
+         alt="PHP logo" title="PHP logo">
+
+    <video width="560" height="315" controls>
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4"
+                type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <iframe width="560" height="315"
+            src="https://www.youtube.com/embed/OK_JCtrrv-c"
+            title="PHP Tutorial"
+            allowfullscreen>
+    </iframe>
+
+    <footer>
+        <p>&copy; Karla Petek &amp;
+            <a href="https://github.com/KarlaPetek/ZadaciPhp">ZadaciPhp</a>.
+            All rights reserved.
+        </p>
+    </footer>
+
 </body>
+</html>
