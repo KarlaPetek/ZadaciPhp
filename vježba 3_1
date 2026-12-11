@@ -1,0 +1,15 @@
+<!DOCTYPE html> 
+<head>  </head>
+<body> 
+    <h1>PHP Syntax</h1>
+    <h2>Basic PHP Syntax</h2>
+    <p>A PHP script can be placed anywhere in the document.</p>
+    <p>A PHP script starts with <?php and ends with ?>:</p>
+    <img src="https://www.w3schools.com/html/img_girl.jpg"
+     alt="Djevojka" title="Djevojka">
+    <img src="slike/php-logo.png" alt="PHP logo" title="PHP logo">
+<footer>
+    <p>&copy;Karla Petek</p>
+    <a href="https://github.com/KarlaPetek/ZadaciPhp"> &amp; <p>ZadaciPhp. All rights reserved.</p>
+</footer>    
+</body>
