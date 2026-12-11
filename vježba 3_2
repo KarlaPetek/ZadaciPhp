@@ -1,0 +1,11 @@
+<!DOCTYPE html> 
+<head></head>
+<body>
+    <div>
+        <p style="color:red"><strong>Prvi</strong></p>
+        <p style="color:red">Drugi <strong>odlomak</strong></p>
+    </div>
+    <p style="color:red">Treći veći <strong>odlomak</strong></p>
+    <p style="color:red">Četvrti i <strong>zadnji</strong> odlomak</p>
+</body>
+
