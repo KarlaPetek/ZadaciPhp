@@ -1,0 +1,8 @@
+<!DOCTYPE html> 
+<head>  </head>
+<body> 
+    <h1>PHP Syntax</h1>
+    <h2>Basic PHP Syntax</h2>
+    <p>A PHP script can be placed anywhere in the document.</p>
+    <p>A PHP script starts with <?php and ends with ?>:</p>
+</body>
