@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <title>Kontakt – LEGO klub Zagreb</title>
+    <style>
+.lego-contact {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+}
+
+.lego-form .form-row {
+    margin-bottom: 15px;
+}
+
+.lego-form .form-row > label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.lego-form input[type="text"],
+.lego-form input[type="email"],
+.lego-form select,
+.lego-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font: inherit;
+}
+
+.lego-form .option {
+    margin-bottom: 8px;
+}
+
+.lego-form input:enabled,
+.lego-form select:enabled,
+.lego-form textarea:enabled {
+    background-color: #ffffff;
+}
+
+.lego-form input[type="text"]:focus,
+.lego-form input[type="email"]:focus,
+.lego-form select:focus,
+.lego-form textarea:focus {
+    border-color: #007bff;
+    background-color: #eef6ff;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.lego-form input[type="checkbox"]:checked + label,
+.lego-form input[type="radio"]:checked + label {
+    font-weight: 700;
+    color: #1a7f1a;
+}
+
+.lego-form input:disabled {
+    background-color: #eeeeee;
+    color: #666666;
+    cursor: not-allowed;
+}
+
+.btn-send {
+    display: inline-block;
+    padding: 0.6rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    background-color: #28a745;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-send:hover {
+    background-color: #218838;
+}
+
+    </style> 
+</head>
+<body>
+
+    <header>
+        <div class="banner">
+            <img src="lego_banner.jpg" alt="Lego">
+        </div>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="#">O nama</a></li>
+                <li><a href="#">Usluge</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="lego-contact">
+            <h2>Kontaktirajte nas – LEGO podrška</h2>
+
+            <p>Ako imate pitanje o svom LEGO setu, ispunite kontakt obrazac u nastavku.</p>
+
+            <form class="lego-form" action="#" method="post">
+                <div class="form-row">
+                    <label for="first-name">Ime *</label>
+                    <input type="text" id="first-name" name="first-name" placeholder="Vaše ime..." required>
+                </div>
+
+                <div class="form-row">
+                    <label for="last-name">Prezime *</label>
+                    <input type="text" id="last-name" name="last-name" placeholder="Vaše prezime..." required>
+                </div>
+
+                <div class="form-row">
+                    <label for="email">Vaš e-mail *</label>
+                    <input type="email" id="email" name="email" placeholder="Vaš e-mail..." required>
+                </div>
+
+                <div class="form-row">
+                    <label for="country">Država</label>
+                    <select id="country" name="country">
+                        <option value="hrvatska">Hrvatska</option>
+                        <option value="slovenija">Slovenija</option>
+                        <option value="drugo">Drugo</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <label for="subject">Poruka</label>
+                    <textarea id="subject" name="subject" rows="5" placeholder="Napišite svoju poruku..."></textarea>
+                </div>
+
+                <div class="form-row">
+                    <p><strong>Newsletter</strong></p>
+                    <div class="option">
+                        <input type="checkbox" id="newsletter" name="newsletter">
+                        <label for="newsletter">Želim primati LEGO novosti i popuste</label>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <p><strong>Način dostave</strong></p>
+
+                    <div class="option">
+                        <input type="radio" id="delivery-standard" name="delivery" value="standardna" checked>
+                        <label for="delivery-standard">Standardna dostava</label>
+                    </div>
+
+                    <div class="option">
+                        <input type="radio" id="delivery-express" name="delivery" value="ekspresna">
+                        <label for="delivery-express">Ekspresna dostava</label>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <label for="promo-code">Promo kod (onemogućeno polje)</label>
+                    <input type="text" id="promo-code" name="promo-code" value="USKORO" disabled>
+                </div>
+
+                <div class="form-row">
+                    <button type="submit" class="btn-send">Pošalji</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        &copy; Karla Petek
+    </footer>
+
+</body>
+</html>
