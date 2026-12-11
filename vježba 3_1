@@ -4,6 +4,72 @@
 <head>
     <meta charset="UTF-8">
     <title>PHP Syntax</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --boja-naslova: #a51f2d;
+            --boja-gumba: #175799;
+            --boja-gumba-hover: #103c6b;
+        }
+
+        .lego-sekcija {
+            background-color: #e8eff7;
+            padding: 70px 20px;
+            margin-top: 20px;
+        }
+
+        .lego-kartica {
+            max-width: 470px;
+            margin: auto;
+            padding: 35px;
+            background-color: #f7f8fa;
+            border: 1px solid #d5dce3;
+            border-radius: 10px;
+            font-family: 'Roboto', Arial, sans-serif;
+            color: #203544;
+        }
+
+        .lego-kartica h1 {
+            font-family: 'Lobster', Georgia, serif;
+            color: var(--boja-naslova);
+            font-size: 56px;
+            margin: 0 0 10px;
+        }
+
+        .lego-kartica h2 {
+            font-size: 20px;
+            margin: 0 0 8px;
+        }
+
+        .lego-kartica p {
+            font-size: 16px;
+            line-height: 1.5;
+            margin: 0 0 20px;
+        }
+
+        .lego-kartica button {
+            font-family: 'Roboto', Arial, sans-serif;
+            background-color: var(--boja-gumba);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 14px 16px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .lego-kartica button:hover {
+            background-color: var(--boja-gumba-hover);
+        }
+
+        .lego-kartica #izazov {
+            margin-top: 15px;
+            margin-bottom: 0;
+        }
+    </style>
 </head>
 <body> 
 
@@ -37,6 +103,24 @@
             All rights reserved.
         </p>
     </footer>
+
+    <section class="lego-sekcija">
+        <div class="lego-kartica" lang="hr">
+            <h1>LEGO klub</h1>
+
+            <h2>Radionica gradnje</h2>
+
+            <p>Od nekoliko kockica složi vozilo koje može istražiti Mars. Ponesi svoju ideju, a kockice te čekaju na radionici.</p>
+
+            <button type="button" onclick="document.getElementById('izazov').hidden = !document.getElementById('izazov').hidden">
+                Pogledaj izazov
+            </button>
+
+            <p id="izazov" hidden>
+                Vozilo mora imati mjesto za dva astronauta i prostor za uzorke s Marsa.
+            </p>
+        </div>
+    </section>
 
 </body>
 </html>
