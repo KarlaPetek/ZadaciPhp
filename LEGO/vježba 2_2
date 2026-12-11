@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <title>Galerija – LEGO klub Zagreb</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+        }
+
+        header {
+            background-color: white;
+            border: 1px solid #cccccc;
+            margin: 20px;
+            padding: 10px;
+        }
+
+        .banner img {
+            width: 100%;
+            display: block;
+            border-bottom: 3px solid #ffcc00;
+        }
+
+        nav {
+            background-color: #333333;
+            padding: 8px;
+            margin-top: 10px;
+        }
+
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        nav li {
+            display: inline-block;
+            margin-right: 15px;
+        }
+
+        .main-nav a[href] {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            text-decoration: none;
+            background-color: #333333;
+            color: #ffffff;
+            border: 1px solid white;
+            font-size: 14px;
+        }
+
+        .main-nav a:visited {
+            color: #dddddd;
+        }
+
+        .main-nav a[href="galerija.html"] {
+            background-color: #0055aa;
+        }
+
+        .main-nav a[href^="https://"] {
+            color: #ffcc00;
+        }
+
+        .main-nav a[target="_blank"] {
+            border: 1px solid #ffcc00;
+        }
+
+        .main-nav a[target="_blank"]::after {
+            content: " ↗";
+        }
+
+        .main-nav a:hover {
+            background-color: #555555;
+        }
+
+        .main-nav a:focus {
+            background-color: #555555;
+            outline: 2px solid #ffffff;
+        }
+
+        .main-nav a:active {
+            transform: scale(0.97);
+        }
+
+        main {
+            background-color: white;
+            border: 1px solid #cccccc;
+            margin: 0 20px 20px 20px;
+            padding: 10px;
+        }
+
+        main h2 {
+            margin-top: 15px;
+            margin-bottom: 8px;
+            color: #333333;
+            font-size: 20px;
+        }
+
+        main p {
+            line-height: 1.5;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .lego-gallery {
+            max-width: 900px;
+            margin: 2rem auto;
+        }
+
+        .gallery-row {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .gallery-row img {
+            width: calc((100% - 2rem) / 3);
+            box-sizing: border-box;
+            height: 250px;
+            object-fit: contain;
+        }
+
+        .lego-gallery img[data-set] {
+            padding: 5px;
+        }
+
+        .lego-gallery img[data-set="city"] {
+            border: 4px solid blue;
+        }
+
+        .lego-gallery img[data-set="technic"] {
+            border: 4px solid orange;
+        }
+
+        .lego-gallery img[data-set="friends"] {
+            border: 4px solid deeppink;
+        }
+
+        .lego-gallery img[src$=".jpg"] {
+            border-radius: 8px;
+        }
+
+        .lego-gallery img[src*="lego"] {
+            background-color: white;
+        }
+
+        .lego-gallery img:hover {
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+            transform: scale(1.03);
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 12px;
+            color: #555555;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="banner">
+            <img src="lego_banner.jpg" alt="Lego">
+        </div>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="#">O nama</a></li>
+                <li><a href="#">Radionice</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+                <li><a href="galerija.html">Galerija</a></li>
+                <li><a href="https://www.lego.com" target="_blank">LEGO službena stranica</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="lego-gallery">
+
+            <h2>Galerija LEGO setova</h2>
+
+            <p>Ovdje možete vidjeti nekoliko LEGO setova iz naše kolekcije.</p>
+
+            <div class="gallery-row">
+                <img src="img/lego_city_1.jpg" alt="LEGO City Formula 1" data-set="city">
+                <img src="img/lego_technic_1.jpg" alt="LEGO Technic trkaći auto" data-set="technic">
+                <img src="img/lego_friends_1.jpg" alt="LEGO Friends kafić" data-set="friends">
+            </div>
+
+            <div class="gallery-row">
+                <img src="img/lego_city_2.jpg" alt="LEGO City vatrogasci" data-set="city">
+                <img src="img/lego_technic_2.jpg" alt="LEGO Technic helikopter" data-set="technic">
+                <img src="img/lego_friends_2.jpg" alt="LEGO Friends kuća" data-set="friends">
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        &copy; Karla Petek
+    </footer>
+
+</body>
+</html>
