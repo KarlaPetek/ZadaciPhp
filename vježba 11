@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <title>Vježba 11</title>
+
+    <link rel="stylesheet"
+          href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <form style="width:300px; margin-top:20px;">
+
+            <div class="form-group">
+                <label for="ime">Ime:</label>
+                <input type="text" class="form-control"
+                       id="ime" name="ime" required>
+            </div>
+
+            <div class="form-group">
+                <label for="prezime">Prezime:</label>
+                <input type="text" class="form-control"
+                       id="prezime" name="prezime" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">E-mail:</label>
+                <input type="email" class="form-control"
+                       id="email" name="email" required>
+            </div>
+
+            <br>
+
+            <div class="radio">
+                <label>
+                    <input type="radio" name="spol" value="musko">
+                    Muško
+                </label>
+            </div>
+
+            <div class="radio">
+                <label>
+                    <input type="radio" name="spol" value="zensko">
+                    Žensko
+                </label>
+            </div>
+
+            <input type="submit" class="btn btn-default" value="Pošalji">
+            <input type="reset" class="btn btn-default" value="Poništi">
+
+        </form>
+    </div>
+
+</body>
+</html>
